@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavin Biotec | Organic Cow Waste Export</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #2e7d32;
+      --secondary: #a5d6a7;
+      --dark: #1b5e20;
+      --light: #f9fff9;
+      --accent: #ffb300;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ================= NAVBAR ================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+    }
+
+    nav h1 {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--primary);
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      height: 90vh;
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('https://images.unsplash.com/photo-1601582589907-f92af5ed9db8') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .hero button {
+      margin-top: 25px;
+      padding: 14px 35px;
+      border: none;
+      background: var(--accent);
+      color: #000;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .hero button:hover {
+      transform: translateY(-3px);
+      background: #ffa000;
+    }
+
+    /* ================= SECTIONS ================= */
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-size: 2.4rem;
+      color: var(--dark);
+    }
+
+    .section-title p {
+      max-width: 700px;
+      margin: 10px auto;
+      color: #555;
+    }
+
+    /* ================= CARDS ================= */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    /* ================= EXPORT ================= */
+    .export {
+      background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+        url('https://images.unsplash.com/photo-1542291026-7eec264c27ff') center/cover no-repeat;
+      color: #333;
+    }
+
+    .export .card {
+      background: white;
+      color: #333;
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    footer h3 {
+      color: var(--secondary);
+      margin-bottom: 10px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media(max-width: 768px) {
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- OPTIONAL LOGIN / WELCOME SCREEN -->
+  <div id="loginScreen" style="position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;background:linear-gradient(rgba(46,125,50,0.9),rgba(27,94,32,0.9)),url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') center/cover no-repeat;">
+    <div style="background:white;padding:40px 30px;border-radius:20px;max-width:380px;width:100%;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,0.25);">
+      <h2 style="color:#2e7d32;margin-bottom:10px;">Welcome to Kavin Biotec</h2>
+      <p style="font-size:0.95rem;color:#555;margin-bottom:25px;">Login is optional. Farmers and buyers can directly explore the website.</p>
+
+      <input type="text" placeholder="Email or Phone" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;margin-bottom:15px;" />
+      <input type="password" placeholder="Password" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;margin-bottom:20px;" />
+
+      <button style="width:100%;padding:12px;border:none;border-radius:25px;background:#2e7d32;color:white;font-weight:600;cursor:pointer;margin-bottom:15px;">Login</button>
+
+      <button onclick="document.getElementById('loginScreen').style.display='none'" style="background:none;border:none;color:#2e7d32;font-weight:600;cursor:pointer;">Skip & Go to Website →</button>
+    </div>
+  </div>
+
+
+  <!-- NAVBAR -->
+  <header>
+    <nav>
+      <h1>Kavin Biotec</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#export">Export</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div>
+      <h2>Connecting Indian Farmers to the World</h2>
+      <p>
+        Kavin Biotec helps farmers sell organic cow waste products such as cow dung, cow urine, and bio-fertilizers to global markets in an eco-friendly way.
+      </p>
+      <a href="#contact"><button>Start Selling Today</button></a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background: linear-gradient(rgba(46,125,50,0.85), rgba(165,214,167,0.85)), url('https://images.unsplash.com/photo-1464226184884-fa280b87c399') center/cover no-repeat;">
+    <div class="container">
+      <div class="section-title">
+        <h2>About Kavin Biotec</h2>
+        <p>
+          We are an agricultural biotech platform empowering Indian farmers by turning cow waste into valuable organic products for worldwide export.
+        </p>
+        
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Farmer Empowerment</h3>
+          <p>Helping rural farmers earn sustainable income using natural resources.</p>
+        </div>
+        <div class="card">
+          <h3>Eco-Friendly Mission</h3>
+          <p>Promoting organic farming and reducing chemical fertilizer usage.</p>
+        </div>
+        <div class="card">
+          <h3>Global Reach</h3>
+          <p>Exporting Indian organic products to multiple countries worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Organic Products</h2>
+        <p>100% natural cow-based products trusted by global buyers.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1598514983318-2f64f8f4796c" alt="Cow" style="width:100%;border-radius:12px;margin-bottom:15px;" />
+          <h3>Cow Dung Fertilizer</h3>
+          <p>Rich in nutrients, improves soil health and crop yield naturally.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="Indian Cow" style="width:100%;border-radius:12px;margin-bottom:15px;" />
+          <h3>Cow Urine Extract</h3>
+          <p>Used in organic pesticides and traditional agricultural practices.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Organic Farming Cow" style="width:100%;border-radius:12px;margin-bottom:15px;" />
+          <h3>Bio Manure Blocks</h3>
+          <p>Processed, dried, and export-ready organic manure solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPORT -->
+  <section class="export" id="export">
+    <div class="container">
+      <div class="section-title">
+        <h2>Worldwide Export Support</h2>
+        <p>From Indian farms to global markets with quality and compliance.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Quality Testing</h3>
+          <p>International-standard quality checks before shipment.</p>
+        </div>
+        <div class="card">
+          <h3>Packaging & Logistics</h3>
+          <p>Safe, hygienic packaging and reliable export logistics.</p>
+        </div>
+        <div class="card">
+          <h3>Global Buyers</h3>
+          <p>Direct connections with organic product buyers worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>Join Kavin Biotec and grow together sustainably.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Email</h3>
+          <p>kavinkavinkavinkavin12381@gmail.com</p>
+        </div>
+        <div class="card">
+          <h3>Phone</h3>
+          <p>+91 8124680050</p>
+        </div>
+        <div class="card">
+          <h3>Location</h3>
+          <p>Tamil Nadu, India</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Kavin Biotec</h3>
+    <p>Empowering Farmers • Supporting Organic Agriculture • Global Trade</p>
+    <p>© 2025 Kavin Biotec. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Login is optional; skip button correctly hides the login screen
+    // Website content is already loaded below
+  </script>
+
+</body>
+</html>
